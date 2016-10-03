@@ -19,17 +19,9 @@ Filuppladdning/Textbox-fält
 
 Filuppladdning initialt, sen en tabellhanterare som räknar ut saker åt dig
 
-**Val av revisor**
-
-Textbox, bara att välja minst en person
-
-**Val av valberedning**
-
-Textbox, lämna tomt för att vakantsätta
-
 **Firmateckningsrätt**
 
-Textbox,
+Textbox, behöver speca format
 
 **Rulesets**
 
