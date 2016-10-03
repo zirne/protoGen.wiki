@@ -3,6 +3,9 @@
 
 ## Frontend
 ### Mötespunkter
+**Låsbara punkter**
+Vissa punkter ska inte kunna tas bort/flyttas i ordningen.
+
 **Ekonomisk berättelse**
 
 Filuppladdningspunkt, går snabbt att skriva när filuppladdningssystemet är klart
